@@ -54,4 +54,3 @@ Customer Sales Analysis demonstrates how SQL can be used to organize, retrieve, 
 ---
 **Project Type:** SQL Internship Project
 
-**Author:** [Your Name]
